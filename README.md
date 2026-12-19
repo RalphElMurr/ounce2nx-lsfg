@@ -85,7 +85,7 @@ To start in a mode, put `30`, `25` or `20` in a file named `lsfg.txt` in the gam
 
 - **30→60 is the one to try first.** On the test Switch, Bananza held 30 real and 60 shown in lighter places and dropped to about 19–29 real in heavier ones. Pokopia was at about 23–24 real.
 - Frame generation itself took about 4 ms of GPU time in Bananza and 4–6 ms in Pokopia.
-- **25→50 and 20→40 can slow a game down** if it moves a fixed step each frame. Bananza with **Hold 30 fps** does. For its lower modes, try **Frame rate mode: Game's choice** in the Ounce2NX settings app.
+- **25→50 and 20→40 can slow a game down** if it moves a fixed step each frame. Bananza with **Hold 30 fps** does. Setting **Frame rate mode: Game's choice** in the Ounce2NX settings app gave normal speed in 20→40 on the test Switch (25→50 was not checked with it).
 - Fast motion and the HUD can warp or smear.
 
 ## Credits and license
