@@ -2,7 +2,7 @@
 
 A patch that adds Lossless Scaling frame generation (LSFG) to the [Ounce2NX](https://github.com/traumzip/Ounce2NX) runtime, with an on-screen frame counter.
 
-**Experimental.** Tried on one Switch 1, with Pokopia and Donkey Kong Bananza. It can crash a game.
+**Experimental.** Tried on one Switch 1, with Pokopia and Donkey Kong Bananza.
 
 This repository holds no game files, no Lossless Scaling files and no shader cache. **You need your own copy of Lossless Scaling.**
 
